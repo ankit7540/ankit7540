@@ -1,7 +1,7 @@
 
 ## Pinned repositories
 
-- [**EET-lifetime-analysis-PSI**](https://github.com/ankit7540/EET-lifetime-analysis-PSI) : Atom coordinate files for chromophores of plant photosystem-I from published PDB file, used for analyzing excitation energy transfer using theoretical models. [![DOI]([https://doi.org/10.1038/s41467-026-79892-w](https://doi.org/10.1038/s41467-026-79892-w))] 
+- [**EET-lifetime-analysis-PSI**](https://github.com/ankit7540/EET-lifetime-analysis-PSI) : Atom coordinate files for chromophores of plant photosystem-I from published PDB file, used for analyzing excitation energy transfer using theoretical models. [![DOI](https://zenodo.org/badge/doi/10.1038/s41467-026-79892-w.svg)](https://doi.org/10.1038/s41467-026-79892-w)  
 `excitation energy transfer` | `photosystem-I` | `photosynthesis` | `FRET`
 
 - [**H2-PolarizabilityMatrixElements**](https://github.com/ankit7540/H2-PolarizabilityMatrixElements) : Set of data on polarizability and a python program for the interpolation (of wavelength dependent polarizability) and computation of the matrix elements(for rovibrational states) for molecular hydrogen (and its isotopologues) within the ground electronic state. [![DOI](https://zenodo.org/badge/doi/10.1063/1.5011433.svg)](https://doi.org/10.1063/1.5011433)
